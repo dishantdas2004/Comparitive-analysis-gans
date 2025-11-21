@@ -1,2 +1,2 @@
 # Comparitive-analysis-gans
-This repo provides code for the comparitive analysis of sea-pix GAN and MuLA GAN
+This repo provides code for the comparative analysis of sea-pix GAN and MuLA GAN
